@@ -1,0 +1,25 @@
+# Build outputs & intermediates
+build/
+x64/
+Win32/
+Debug/
+Release/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.ipdb
+*.iobj
+*.tlog
+*.log
+*.dll
+
+# Third-party SDKs (download separately; kept locally in deps/)
+deps/
+
+# Visual Studio & editor files
+.vs/
+*.user
+*.suo
+*.vcxproj.user
